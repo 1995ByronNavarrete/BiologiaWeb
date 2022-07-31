@@ -1,0 +1,73 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: rgba(123, 187, 233, 0.4);
+}
+
+/*icono*/
+.icono_principal .icono_principal_img{
+    height: 65px;
+    width: 60px;
+    position: relative;
+}
+
+.icono_principal .icono_principal_img .icono_biologia{
+    width: 50px;
+    height: 50px;
+    animation: bounce 1.5s infinite;
+    z-index: 2;
+}
+
+.icono_principal .texto_icono{
+    color: #fff;
+    font-size: 20px;
+}
+
+@keyframes bounce {
+    10%{
+        width: 50px;
+        height: 50px;
+    }
+
+    50% {
+        width: 55px;
+        height: 45px;
+        transform: translateY(10px);
+    }
+}
+
+.icono_principal .icono_principal_img  .shadow{
+    background-color: rgba(8, 8, 8, 0.2);
+    width: 45px;
+    height: 10px;
+    border-radius: 50%;
+    position: absolute;
+    left: 8px;
+    bottom: -3px;
+    animation: shrink 1.5s infinite;
+    z-index: 1;
+}
+
+@keyframes shrink {
+    50%{
+        transform: scale(0.5);
+    }
+}
+
+/*main*/
+main{
+    background-color: rgba(255, 255, 255,0.7);
+}
+
+/*footer*/
+footer .logo{
+    width: 100px;
+    height: 100px;
+}
+
+/*Formulario*/
+textarea{
+    resize: none;
+}
