@@ -226,6 +226,7 @@ enviarRespuesta.addEventListener('click',() =>{
     cargarDatos();
 })
 
+//<a class="nav-link fw-bold" id="test" href="#">Test</a>
 document.querySelector('.evaluar').addEventListener('click',async e =>{
     const { value: password } = await Swal.fire({
         title: 'Enter your password',
@@ -258,6 +259,8 @@ function convertirInt(numero){
 
 //Revisar y asignar puntajeFinal
 document.addEventListener('click', async e =>{
+    
+    //<a class="nav-link fw-bold evaluar disabled" href="#">Evaluar Test</a>
     if(e.target.classList.contains('btn-evaluar')){
         let id = e.target.dataset.id;
    

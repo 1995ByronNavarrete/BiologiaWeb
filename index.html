@@ -16,7 +16,12 @@
 </head>
 
 <body>
-    <header class="sticky-top shadow bg-success" id="header">
+    <!--Boton sticky-->
+    <button id="btn-enlace" class="d-sm-block d-md-block d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+        <span>🔗</span>
+    </button>
+
+    <header class="shadow bg-success sticky-top" id="header">
         <nav class="navbar navbar-expand-lg navbar-dark">
             <div class="container-fluid">
                 <a class="navbar-brand icono_principal d-flex justify-content-between align-items-center p-0" href="#">
@@ -42,198 +47,105 @@
                         <a class="nav-link fw-bold" href="#celulaAnimal">Célula Animal</a>
                         <a class="nav-link fw-bold" href="#celulaVegetal">Célula Vegetal</a>
                         <a class="nav-link fw-bold" href="#diferencias">Diferencias</a>
-                        <a class="nav-link fw-bold" id="test" href="#">Test</a>
                         <a class="nav-link fw-bold" href="#sobreNosotros">Sobre nosotros</a>
-                        <a class="nav-link fw-bold evaluar disabled" href="#">Evaluar Test</a>
+                        <a class="nav-link fw-bold" href="#">login</a>
                     </div>
                 </div>
             </div>
         </nav>
     </header>
 
-    <main class="container box-sizing p-3">
-        <article id="celula" class="pb-5">
-            <h1 class="p-3">Célula animal y vegetal</h1>
-
-            <section class="card">
-                <div class="card-body">
-                    <h3 class="card-title">¿Qué son las Células?</h3>
-                    <p class="card-text text-wrap">
-                        La célula es el componente básico de todos los seres vivos. El cuerpo humano está compuesto por
-                        billones de células.
-                        Le brindan estructura al cuerpo, absorben los nutrientes de los alimentos, convierten estos
-                        nutrientes en energía y realizan funciones especializadas.
-                        Las células también contienen el material hereditario del organismo y pueden hacer copias de sí
-                        mismas.
-                    </p>
-
-                    <p class="card-text">
-                        Las células constan de muchas partes, cada una con una función diferente. Algunas de estas
-                        partes, llamadas orgánulos, son estructuras especializadas
-                        que realizan ciertas tareas dentro de la célula. Las células humanas contienen las siguientes
-                        partes principales:
-                    </p>
-
-                    <ul class="nav nav-tabs" id="myTab" role="tablist" style="font-size: 15px;">
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link active" id="citoplasma-tab" data-bs-toggle="tab"
-                                data-bs-target="#citoplasma" type="button" role="tab" aria-controls="citoplasma"
-                                aria-selected="true">Citoplasma</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="citoesqueleto-tab" data-bs-toggle="tab"
-                                data-bs-target="#citoesqueleto" type="button" role="tab" aria-controls="citoesqueleto"
-                                aria-selected="false">Citoesqueleto</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="reticulo-tab" data-bs-toggle="tab" data-bs-target="#reticulo"
-                                type="button" role="tab" aria-controls="reticulo" aria-selected="false">Retículo
-                                endoplásmico</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="golgi-tab" data-bs-toggle="tab" data-bs-target="#golgi"
-                                type="button" role="tab" aria-controls="golgi" aria-selected="false">Aparato de
-                                Golgi</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="lilosoma-tab" data-bs-toggle="tab" data-bs-target="#lilosoma"
-                                type="button" role="tab" aria-controls="lilosoma" aria-selected="false">Lisosomas y
-                                peroxisomas</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="mitocondrias-tab" data-bs-toggle="tab"
-                                data-bs-target="#mitocondrias" type="button" role="tab" aria-controls="mitocondrias"
-                                aria-selected="false">Mitocondrias</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="nucleo-tab" data-bs-toggle="tab" data-bs-target="#nucleo"
-                                type="button" role="tab" aria-controls="nucleo" aria-selected="false">Núcleo</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="celular-tab" data-bs-toggle="tab" data-bs-target="#celular"
-                                type="button" role="tab" aria-controls="celular" aria-selected="false">Membrana
-                                celular</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="ribosomas-tab" data-bs-toggle="tab" data-bs-target="#ribosomas"
-                                type="button" role="tab" aria-controls="ribosomas"
-                                aria-selected="false">Ribosomas</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="vacuolas-tab" data-bs-toggle="tab" data-bs-target="#vacuolas"
-                                type="button" role="tab" aria-controls="vacuolas"
-                                aria-selected="false">Vacuolas</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="microtubulos-tab" data-bs-toggle="tab" data-bs-target="#microtubulos"
-                                type="button" role="tab" aria-controls="microtubulos"
-                                aria-selected="false">Microtúbulos</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="vesiculas-tab" data-bs-toggle="tab" data-bs-target="#vesiculas"
-                                type="button" role="tab" aria-controls="vesiculas"
-                                aria-selected="false">Vesículas</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="nucleolo-tab" data-bs-toggle="tab" data-bs-target="#nucleolo"
-                                type="button" role="tab" aria-controls="nucleolo"
-                                aria-selected="false">Núcleolo</button>
-                        </li>
-                        <li class="nav-item" role="presentation">
-                            <button class="nav-link" id="cloroplastos-tab" data-bs-toggle="tab" data-bs-target="#cloroplastos"
-                                type="button" role="tab" aria-controls="cloroplastos"
-                                aria-selected="false">Cloroplastos</button>
-                        </li>
-                    </ul>
-
-                    <div class="tab-content p-3 mb-2" id="myTabContent">
-                        <div class="tab-pane fade show active" id="citoplasma" role="tabpanel"
-                            aria-labelledby="citoplasma-tab">
-                            Dentro de las células, el citoplasma está formado por un líquido gelatinoso (llamado
-                            citosol) y otras estructuras que rodean el núcleo.
-                        </div>
-                        <div class="tab-pane fade" id="citoesqueleto" role="tabpanel"
-                            aria-labelledby="citoesqueleto-tab">
-                            El citoesqueleto es una red de fibras largas que forman el marco estructural de la célula.
-                            El citoesqueleto tiene varias funciones críticas, incluyendo determinar la forma celular,
-                            participar en la división celular y permitir que las células se muevan. También brinda un
-                            sistema similar a una vía que dirige el movimiento de orgánulos y otras sustancias dentro de
-                            las células.
-                        </div>
-                        <div class="tab-pane fade" id="reticulo" role="tabpanel" aria-labelledby="reticulo-tab">
-                            Este orgánulo ayuda a procesar las moléculas creadas por la célula. Además, el retículo
-                            endoplásmico transporta estas moléculas a sus destinos específicos, ya sea dentro o fuera de
-                            la célula.
-                        </div>
-                        <div class="tab-pane fade" id="golgi" role="tabpanel" aria-labelledby="golgi-tab">
-                            El aparato de Golgi empaqueta las moléculas procesadas por el retículo endoplásmico para ser
-                            transportadas fuera de la célula.
-                        </div>
-                        <div class="tab-pane fade" id="lilosoma" role="tabpanel" aria-labelledby="lilosoma-tab">
-                            Estos orgánulos son el centro de reciclaje de la célula. Digieren bacterias extrañas que
-                            invaden la célula, eliminan las sustancias tóxicas y reciclan sus componentes celulares
-                            gastados.
-                        </div>
-                        <div class="tab-pane fade" id="mitocondrias" role="tabpanel" aria-labelledby="mitocondrias-tab">
-                            Las mitocondrias son orgánulos complejos que convierten la energía de los alimentos para que
-                            la célula la pueda usar. Tienen su propio material genético, separado del ADN del núcleo, y
-                            pueden hacer copias de sí mismas.
-                        </div>
-                        <div class="tab-pane fade" id="nucleo" role="tabpanel" aria-labelledby="nucleo-tab">
-                            El núcleo sirve como centro de comando de la célula, enviando instrucciones a la célula para
-                            que crezca, madure, se divida o muera. También alberga ADN (ácido desoxirribonucleico), el
-                            material hereditario de la célula. El núcleo está rodeado por una membrana llamada envoltura
-                            nuclear, la que protege el ADN y separa el núcleo del resto de la célula.
-                        </div>
-                        <div class="tab-pane fade" id="celular" role="tabpanel" aria-labelledby="celular-tab">
-                            La membrana celular (o membrana citoplasmática) es el revestimiento exterior de la célula.
-                            Separa la célula de su entorno y permite que los materiales entren y salgan de ella.
-                        </div>
-                        <div class="tab-pane fade" id="ribosomas" role="tabpanel" aria-labelledby="ribosomas-tab">
-                            Los ribosomas son orgánulos que procesan las instrucciones genéticas de la célula para crear
-                            proteínas. Estos orgánulos pueden flotar libremente en el citoplasma o estar conectados al
-                            retículo endoplásmico (ver arriba).
-                        </div>
-                        <div class="tab-pane fade" id="vacuolas" role="tabpanel" aria-labelledby="vacuolas-tab">
-                            Estructuras que se encuentran presentes en todas las células vegetales. Varían en función de la célula a la que pertenecen. Tienen como función el almacenamiento y transporte. Contribuyen al crecimiento de los órganos y tejidos vegetales. Además, intervienen en el proceso de homeostasis (regulación del organismo).
-                        </div>
-                        <div class="tab-pane fade" id="microtubulos" role="tabpanel" aria-labelledby="microtubulos-tab">
-                            Estructuras tubulares que tienen entre sus funciones: el transporte intracelular, el desplazamiento y la organización de los organelos en la célula y la intervención en la división celular (tanto en mitosis como en meiosis).
-                        </div>
-                        <div class="tab-pane fade" id="vesiculas" role="tabpanel" aria-labelledby="vesiculas-tab">
-                            Sacos intracelulares cuya función es almacenar, transmitir o dirigir residuos celulares. Se encuentran separadas del citoplasma por una membrana.
-                        </div>
-                        <div class="tab-pane fade" id="nucleolo" role="tabpanel" aria-labelledby="nucleolo-tab">
-                            Región dentro del núcleo compuesto por ARN y proteínas. Su función es la síntesis del ARN ribosómico.
-                        </div>
-                        <div class="tab-pane fade" id="cloroplastos" role="tabpanel" aria-labelledby="cloroplastos-tab">
-                            Plastos que se encuentran exclusivamente en células de algas y plantas. Son los encargados de llevar a cabo el proceso de fotosíntesis en la célula. Poseen sacos internos que encierran la clorofila.
-                        </div>
-                    </div>
+    <main class="container m-auto box-sizing m-0 p-0">
+        <div class="container col-xxl-8 pb-2">
+            <div class="row d-flex flex-lg-row-reverse align-items-center py-2 bg-success text-light p-5">
+              <div class="col-12 col-sm-12 col-lg-6 d-flex justify-content-center align-items-center text-center">
+                <img src="./assets/img/celulas.png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="350" height="350" loading="lazy">
+              </div>
+              <div class="col-lg-6 py-2">
+                <h1 class="fw-bold lh-1 mb-3">Aprende todo sobre las Celulas</h1>
+                <p class="lead">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae veritatis, deserunt facilis aut atque ratione iure adipisci voluptates distinctio veniam!</p>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+                  <button type="button" class="btn btn-primary px-4 me-md-2">Leer más</button>
+                  <button type="button" class="btn btn-info px-4">Realizar test</button>
                 </div>
-            </section>
+              </div>
+            </div>
+        </div>
 
-            <section class="card mt-2">
+        <div class="row w-100 m-0 p-0">
+            <article id="celula" class="col-12 col-sm-12 col-md-12 col-lg-9 d-flex flex-column align-items-center m-0 p-0 card">
+                <div class="card-title m-0 p-0 d-flex flex-column flex-md-row justify-content-around w-100 align-items-center">
+                    <h2 class="pt-2 d-block">¿Qué es una Célula?</h2>                      
+                    <a class="btn btn-outline-success fw-bold" data-bs-toggle="modal" href="#exampleModalToggle" role="button">Partes de la Celula <img src="./assets/img/celda.png" class="img-flid" width="30" height="30" alt=""></a>
+                </div>
+                <div class="card-body w-100 m-0 px-sm-1 px-md-5">
+                    <iframe class="w-100" height="350" src="https://www.youtube.com/embed/o3NV-jFI8Dk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </article>
+
+            <aside class="col-12 col-sm-12 col-md-12 col-lg-3 d-none d-sm-none d-md-none d-lg-block">
+                <div class="list-group">
+                    <a href="#" class="text-center list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                          <h5 class="mb-1 w-100">Bibliografia</h5>
+                        </div>
+                      </a>
+                    <a href="https://www.youtube.com/c/Biol%C3%B3gikmente" target="_blank" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Biologicamente</h6>
+                          </div>
+                          <p class="mb-1">Canal de youtube de biologia</p>
+                          <small class="text-primary">visitanos</small>
+                    </a>
+                    <a href="https://medlineplus.gov/spanish/genetica/entender/basica/celula/" target="_blank" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">MedlinePlus</h6>
+                          </div>
+                          <p class="mb-1">Biblioteca Nacional de Medicina</p>
+                          <small class="text-primary">visitanos</small>
+                    </a>
+                    <a href="https://www.diferenciador.com/celula-animal-y-vegetal/" target="_blank" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Diferenciador</h6>
+                          </div>
+                          <p class="mb-1">Descubre las diferencias y las semejanzas</p>
+                          <small class="text-primary">visitanos</small>
+                    </a>
+                    <a href="https://www.ecologiaverde.com/semejanza-y-diferencia-entre-celula-animal-y-vegetal-1533.html" target="_blank" class="list-group-item list-group-item-action">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h6 class="mb-1">Ecologia Verde</h6>
+                          </div>
+                          <p class="mb-1">Semejanzas y diferencia entre las celulas animal y vegetal</p>
+                          <small class="text-primary">visitanos</small>
+                    </a>
+                    
+                  </div>
+            </aside>
+
+            <section class="mt-2">
                 <div class="row p-4" id="celulaAnimal">
                     <div
-                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center">
-                        <h3 class="card-title my-3 text-center">¿Qué es una célula animal?</h3>
-                        <img src="./assets/img/celulaAnimal.jpg" class="img-fluid w-100 m-auto" alt="">
-                        <p class="mt-3">
-                            La célula animal es una célula eucariota caracterizada por la presencia de núcleo, membrana
-                            plasmática y citoplasma. Se diferencia de la célula vegetal por la ausencia de pared celular
-                            y cloroplastos. Además se pueden encontrar vacuolas más pequeñas y más abundantes en
-                            comparación con las de una célula vegetal.
-                        </p>
-                        <p>
-                            Las células animales pueden adoptar diversas formas. También son capaces de capturar y
-                            digerir otras estructuras.
-                        </p>
-                        <p>
-                            Algunas de las células animales más destacadas son las neuronas del sistema nervioso, los
-                            leucocitos del sistema inmunitario, los óvulos y los espermatozoides del sistema
-                            reproductor.
-                        </p>
+                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center card">
+                        <h3 class="card-title my-3 text-center border-bottom w-100 p-2">¿Qué es una célula animal?</h3>
+                        
+                        <img src="./assets/img/celulaAnimal.jpg" class="img-fluid w-100 m-auto quitarFondo" alt="">
+                        <div class="parrafos mt-3 color1 p-3 rounded lead text-dark">
+                            <p>
+                                La célula animal es una célula eucariota caracterizada por la presencia de núcleo, membrana
+                                plasmática y citoplasma. Se diferencia de la célula vegetal por la ausencia de pared celular
+                                y cloroplastos. Además se pueden encontrar vacuolas más pequeñas y más abundantes en
+                                comparación con las de una célula vegetal.
+                            </p>
+                            <p>
+                                Las células animales pueden adoptar diversas formas. También son capaces de capturar y
+                                digerir otras estructuras.
+                            </p>
+                            <p>
+                                Algunas de las células animales más destacadas son las neuronas del sistema nervioso, los
+                                leucocitos del sistema inmunitario, los óvulos y los espermatozoides del sistema
+                                reproductor.
+                            </p>
+                        </div>
 
                         <h3 class="card-title my-3 text-center">Características de la célula animal</h3>
                         <div class="accordion accordion-flush w-100" id="accordionFlushExample">
@@ -334,22 +246,24 @@
 
                     <div
                         id="celulaVegetal"
-                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center">
-                        <h3 class="card-title my-3 text-center">¿Qué es una célula vegetal?</h3>
-                        <img src="./assets/img/celulaVegetal.jpg" class="img-fluid w-100 m-auto my-0" alt="">
-                        <p class="mt-3">
-                            La célula vegetal es una célula eucariota que se caracteriza por la presencia de una pared
-                            celular que le da soporte y protección, a la vez que permite la comunicación celular. Esta
-                            pared puede encontrarse en otros tipos de células eucariotas.
-                        </p>
-                        <p>
-                            Al igual que la célula animal, presenta un núcleo diferenciado, membrana y citoplasma.
-                        </p>
-                        <p>
-                            Sin embargo, la célula vegetal contiene partes únicas que se encargan del proceso de la
-                            fotosíntesis. Algo fundamental, pues permite a las plantas liberar el oxígeno que los seres
-                            vivos necesitan para existir.
-                        </p>
+                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center card">
+                        <h3 class="card-title my-3 text-center border-bottom w-100 p-2">¿Qué es una célula vegetal?</h3>
+                        <img src="./assets/img/celulaVegetal.jpg" class="img-fluid w-100 m-auto quitarFondo" alt="">
+                        <div class="parrafos mt-3 color2 p-3 rounded lead text-dark">
+                            <p>
+                                La célula vegetal es una célula eucariota que se caracteriza por la presencia de una pared
+                                celular que le da soporte y protección, a la vez que permite la comunicación celular. Esta
+                                pared puede encontrarse en otros tipos de células eucariotas.
+                            </p>
+                            <p>
+                                Al igual que la célula animal, presenta un núcleo diferenciado, membrana y citoplasma.
+                            </p>
+                            <p>
+                                Sin embargo, la célula vegetal contiene partes únicas que se encargan del proceso de la
+                                fotosíntesis. Algo fundamental, pues permite a las plantas liberar el oxígeno que los seres
+                                vivos necesitan para existir.
+                            </p>
+                        </div>
 
                         <h3 class="card-title my-3 text-center">Características de la célula vegetal</h3>
                         <div class="accordion accordion-flush w-100" id="accordionFlushExample2">
@@ -482,7 +396,7 @@
                 </div>
 
                 <h3 class="text-center my-3" id="diferencias">Diferencias entre estas células</h3>
-                <article class="row m-auto w-100 p-0">
+                <article class="row m-auto w-100 pb-5">
                     <div class="col-sm-10 col-md-8 col-lg-8 m-auto p-0 border table-responsive">
                         <table class="table table-striped border m-0 p-0">
                             <thead class="bg-success text-light fw-bold">
@@ -544,12 +458,10 @@
                     </div>
                 </article>
             </section>
-        </article>
-
-
+        </div>
     </main>
 
-    <footer class="mt-5 bg-success text-center text-light pt-4 d-flex flex-column justify-content-center" id="sobreNosotros">
+    <footer class="bg-success text-center text-light pt-4 d-flex flex-column justify-content-center" id="sobreNosotros">
         <div class="text-center">
             <!--Logo-->
             <div class="logo d-flex rounded-circle bg-light m-auto">
@@ -750,11 +662,208 @@
         </div>
       </div>
 
+    <!--Modal para las partes de la Celula-->
+    <div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="exampleModalToggleLabel">Partes de la Célula</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <ul class="nav nav-tabs" id="myTab" role="tablist" style="font-size: 15px;">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="citoplasma-tab" data-bs-toggle="tab"
+                            data-bs-target="#citoplasma" type="button" role="tab" aria-controls="citoplasma"
+                            aria-selected="true">Citoplasma</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="citoesqueleto-tab" data-bs-toggle="tab"
+                            data-bs-target="#citoesqueleto" type="button" role="tab" aria-controls="citoesqueleto"
+                            aria-selected="false">Citoesqueleto</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="reticuloEndoplasmatico-tab" data-bs-toggle="tab" data-bs-target="#reticuloEndoplasmatico"
+                            type="button" role="tab" aria-controls="reticuloEndoplasmatico" aria-selected="false">Retículo
+                            endoplásmico</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="aparato-tab" data-bs-toggle="tab" data-bs-target="#aparato"
+                            type="button" role="tab" aria-controls="aparato" aria-selected="false">Aparato de
+                            Golgi</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="lilosoma-tab" data-bs-toggle="tab" data-bs-target="#lilosoma"
+                            type="button" role="tab" aria-controls="lilosoma" aria-selected="false">Lisosomas y
+                            peroxisomas</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="mitocondria-tab" data-bs-toggle="tab"
+                            data-bs-target="#mitocondria" type="button" role="tab" aria-controls="mitocondria"
+                            aria-selected="false">Mitocondrias</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="nucle-tab" data-bs-toggle="tab" data-bs-target="#nucle"
+                            type="button" role="tab" aria-controls="nucle" aria-selected="false">Núcleo</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="celular-tab" data-bs-toggle="tab" data-bs-target="#celular"
+                            type="button" role="tab" aria-controls="celular" aria-selected="false">Membrana
+                            celular</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="ribosomas-tab" data-bs-toggle="tab" data-bs-target="#ribosomas"
+                            type="button" role="tab" aria-controls="ribosomas"
+                            aria-selected="false">Ribosomas</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="vacuolas-tab" data-bs-toggle="tab" data-bs-target="#vacuolas"
+                            type="button" role="tab" aria-controls="vacuolas"
+                            aria-selected="false">Vacuolas</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="microtubulos-tab" data-bs-toggle="tab" data-bs-target="#microtubulos"
+                            type="button" role="tab" aria-controls="microtubulos"
+                            aria-selected="false">Microtúbulos</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="vesiculas-tab" data-bs-toggle="tab" data-bs-target="#vesiculas"
+                            type="button" role="tab" aria-controls="vesiculas"
+                            aria-selected="false">Vesículas</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="nucleolo-tab" data-bs-toggle="tab" data-bs-target="#nucleolo"
+                            type="button" role="tab" aria-controls="nucleolo"
+                            aria-selected="false">Núcleolo</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="cloroplastos-tab" data-bs-toggle="tab" data-bs-target="#cloroplastos"
+                            type="button" role="tab" aria-controls="cloroplastos"
+                            aria-selected="false">Cloroplastos</button>
+                    </li>
+                </ul>
 
+                <div class="tab-content p-3 mb-2" id="myTabContent">
+                    <div class="tab-pane fade show active" id="citoplasma" role="tabpanel"
+                        aria-labelledby="citoplasma-tab">
+                        Dentro de las células, el citoplasma está formado por un líquido gelatinoso (llamado
+                        citosol) y otras estructuras que rodean el núcleo.
+                    </div>
+                    <div class="tab-pane fade" id="citoesqueleto" role="tabpanel"
+                        aria-labelledby="citoesqueleto-tab">
+                        El citoesqueleto es una red de fibras largas que forman el marco estructural de la célula.
+                        El citoesqueleto tiene varias funciones críticas, incluyendo determinar la forma celular,
+                        participar en la división celular y permitir que las células se muevan. También brinda un
+                        sistema similar a una vía que dirige el movimiento de orgánulos y otras sustancias dentro de
+                        las células.
+                    </div>
+                    <div class="tab-pane fade" id="reticuloEndoplasmatico" role="tabpanel" aria-labelledby="reticuloEndoplasmatico-tab">
+                        Este orgánulo ayuda a procesar las moléculas creadas por la célula. Además, el retículo
+                        endoplásmico transporta estas moléculas a sus destinos específicos, ya sea dentro o fuera de
+                        la célula.
+                    </div>
+                    <div class="tab-pane fade" id="aparato" role="tabpanel" aria-labelledby="aparato-tab">
+                        El aparato de Golgi empaqueta las moléculas procesadas por el retículo endoplásmico para ser
+                        transportadas fuera de la célula.
+                    </div>
+                    <div class="tab-pane fade" id="lilosoma" role="tabpanel" aria-labelledby="lilosoma-tab">
+                        Estos orgánulos son el centro de reciclaje de la célula. Digieren bacterias extrañas que
+                        invaden la célula, eliminan las sustancias tóxicas y reciclan sus componentes celulares
+                        gastados.
+                    </div>
+                    <div class="tab-pane fade" id="mitocondria" role="tabpanel" aria-labelledby="mitocondria-tab">
+                        Las mitocondrias son orgánulos complejos que convierten la energía de los alimentos para que
+                        la célula la pueda usar. Tienen su propio material genético, separado del ADN del núcleo, y
+                        pueden hacer copias de sí mismas.
+                    </div>
+                    <div class="tab-pane fade" id="nucle" role="tabpanel" aria-labelledby="nucle-tab">
+                        El núcleo sirve como centro de comando de la célula, enviando instrucciones a la célula para
+                        que crezca, madure, se divida o muera. También alberga ADN (ácido desoxirribonucleico), el
+                        material hereditario de la célula. El núcleo está rodeado por una membrana llamada envoltura
+                        nuclear, la que protege el ADN y separa el núcleo del resto de la célula.
+                    </div>
+                    <div class="tab-pane fade" id="celular" role="tabpanel" aria-labelledby="celular-tab">
+                        La membrana celular (o membrana citoplasmática) es el revestimiento exterior de la célula.
+                        Separa la célula de su entorno y permite que los materiales entren y salgan de ella.
+                    </div>
+                    <div class="tab-pane fade" id="ribosomas" role="tabpanel" aria-labelledby="ribosomas-tab">
+                        Los ribosomas son orgánulos que procesan las instrucciones genéticas de la célula para crear
+                        proteínas. Estos orgánulos pueden flotar libremente en el citoplasma o estar conectados al
+                        retículo endoplásmico (ver arriba).
+                    </div>
+                    <div class="tab-pane fade" id="vacuolas" role="tabpanel" aria-labelledby="vacuolas-tab">
+                        Estructuras que se encuentran presentes en todas las células vegetales. Varían en función de la célula a la que pertenecen. Tienen como función el almacenamiento y transporte. Contribuyen al crecimiento de los órganos y tejidos vegetales. Además, intervienen en el proceso de homeostasis (regulación del organismo).
+                    </div>
+                    <div class="tab-pane fade" id="microtubulos" role="tabpanel" aria-labelledby="microtubulos-tab">
+                        Estructuras tubulares que tienen entre sus funciones: el transporte intracelular, el desplazamiento y la organización de los organelos en la célula y la intervención en la división celular (tanto en mitosis como en meiosis).
+                    </div>
+                    <div class="tab-pane fade" id="vesiculas" role="tabpanel" aria-labelledby="vesiculas-tab">
+                        Sacos intracelulares cuya función es almacenar, transmitir o dirigir residuos celulares. Se encuentran separadas del citoplasma por una membrana.
+                    </div>
+                    <div class="tab-pane fade" id="nucleolo" role="tabpanel" aria-labelledby="nucleolo-tab">
+                        Región dentro del núcleo compuesto por ARN y proteínas. Su función es la síntesis del ARN ribosómico.
+                    </div>
+                    <div class="tab-pane fade" id="cloroplastos" role="tabpanel" aria-labelledby="cloroplastos-tab">
+                        Plastos que se encuentran exclusivamente en células de algas y plantas. Son los encargados de llevar a cabo el proceso de fotosíntesis en la célula. Poseen sacos internos que encierran la clorofila.
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Menu canvas enlaces-->
+      <div class="offcanvas offcanvas-start col-bg-1" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title text-light fw-bold" id="offcanvasExampleLabel">Referencias</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="list-group">
+            <a href="#" class="text-center list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                  <h5 class="mb-1 w-100">Bibliografia</h5>
+                </div>
+              </a>
+            <a href="https://www.youtube.com/c/Biol%C3%B3gikmente" target="_blank" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">Biologicamente</h6>
+                  </div>
+                  <p class="mb-1">Canal de youtube de biologia</p>
+                  <small class="text-primary">visitanos</small>
+            </a>
+            <a href="https://medlineplus.gov/spanish/genetica/entender/basica/celula/" target="_blank" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">MedlinePlus</h6>
+                  </div>
+                  <p class="mb-1">Biblioteca Nacional de Medicina</p>
+                  <small class="text-primary">visitanos</small>
+            </a>
+            <a href="https://www.diferenciador.com/celula-animal-y-vegetal/" target="_blank" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">Diferenciador</h6>
+                  </div>
+                  <p class="mb-1">Descubre las diferencias y las semejanzas</p>
+                  <small class="text-primary">visitanos</small>
+            </a>
+            <a href="https://www.ecologiaverde.com/semejanza-y-diferencia-entre-celula-animal-y-vegetal-1533.html" target="_blank" class="list-group-item list-group-item-action">
+                <div class="d-flex w-100 justify-content-between">
+                    <h6 class="mb-1">Ecologia Verde</h6>
+                  </div>
+                  <p class="mb-1">Semejanzas y diferencia entre las celulas animal y vegetal</p>
+                  <small class="text-primary">visitanos</small>
+            </a>
+            
+          </div>
+        </div>
+      </div>
     <!--Bootstrap js-->
     <script src="./assets/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="./assets/sweeatalert/sweetalert2@11.js"></script>
     <script src="./assets/js/app.js"></script>
+    <script src="./assets/js/main.js" type="module"></script>
 </body>
 
 </html>
