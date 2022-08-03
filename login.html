@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <!--Icono de la pagina-->
+      <link rel="icon" href="./assets/img/biologia.png">
+      <title>Login</title>
+      <!--Estilos bootstrap-->
+      <link rel="stylesheet" href="./assets/bootstrap/css/bootstrap.min.css">
+      <link rel="stylesheet" href="./assets/css/login.css">
+</head>
+<body>
+    <div class="contenedor_main container-fluid m-0 p-0 min-vw-100 min-vh-100 d-flex justify-content-center align-items-center contenedor-login position-relative">
+        <img src="./assets/img/bg-login.jpg" class="fondo" alt="">
+        <a href="index.html" class="volver btn btn-outline-success rounded-pill"><span class="px-3">←</span></a>
+
+        <div class="login col-11 col-sm-11 col-md-4 col-lg-4 row rounded">
+            <div class="logo col-12 text-dark mb-3 py-1 d-flex justify-content-center align-items-center">
+                <img src="./assets/img/logoInm.png" class="logo-login my-2 mx-1" alt="">
+                <h3 class="rounded py-1 text-dark mx-1 text-center">INM - Login</h3>
+            </div>
+
+            <div class="input_login col-10 m-auto text-dark fw-bold lead">
+                <form>
+                    <div class="mb-3">
+                      <label for="exampleInputUsuario" class="form-label">Nombre de Usuario</label>
+                      <input type="text" class="form-control rounded-pill" id="exampleInputUsuario" autocomplete="off" placeholder="Ingrese su nombre de usuario" required>
+                    </div>
+                    <div class="mb-3">
+                      <label for="exampleInputPassword" class="form-label">Contraseña</label>
+                      <input type="password" class="form-control rounded-pill" id="exampleInputPassword" autocomplete="off" placeholder="Ingrese su contraseña" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary rounded-pill px-5 my-4">Entrar</buttom>
+                </form>
+            </div>
+        </div>
+    </div>
+     <!--Bootstrap js-->
+     <script src="./assets/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

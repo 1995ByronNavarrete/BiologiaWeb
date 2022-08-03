@@ -48,7 +48,7 @@
                         <a class="nav-link fw-bold" href="#celulaVegetal">Célula Vegetal</a>
                         <a class="nav-link fw-bold" href="#diferencias">Diferencias</a>
                         <a class="nav-link fw-bold" href="#sobreNosotros">Sobre nosotros</a>
-                        <a class="nav-link fw-bold" href="#">login</a>
+                        <a class="nav-link fw-bold" href="login.html">login</a>
                     </div>
                 </div>
             </div>
@@ -65,15 +65,15 @@
                 <h1 class="fw-bold lh-1 mb-3">Aprende todo sobre las Celulas</h1>
                 <p class="lead">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Recusandae veritatis, deserunt facilis aut atque ratione iure adipisci voluptates distinctio veniam!</p>
                 <div class="d-grid gap-2 d-md-flex justify-content-md-start">
-                  <button type="button" class="btn btn-primary px-4 me-md-2">Leer más</button>
-                  <button type="button" class="btn btn-info px-4">Realizar test</button>
+                  <a href="#" class="btn btn-primary px-4 me-md-2">Leer más</a>
+                  <a href="login.html" class="btn btn-info px-4">Realizar test</a>
                 </div>
               </div>
             </div>
         </div>
 
-        <div class="row w-100 m-0 p-0">
-            <article id="celula" class="col-12 col-sm-12 col-md-12 col-lg-9 d-flex flex-column align-items-center m-0 p-0 card">
+        <div class="row w-100 m-0 p-0" id="celula">
+            <article class="col-12 col-sm-12 col-md-12 col-lg-9 d-flex flex-column align-items-center m-0 p-0 card">
                 <div class="card-title m-0 p-0 d-flex flex-column flex-md-row justify-content-around w-100 align-items-center">
                     <h2 class="pt-2 d-block">¿Qué es una Célula?</h2>                      
                     <a class="btn btn-outline-success fw-bold" data-bs-toggle="modal" href="#exampleModalToggle" role="button">Partes de la Celula <img src="./assets/img/celda.png" class="img-flid" width="30" height="30" alt=""></a>
@@ -123,13 +123,16 @@
             </aside>
 
             <section class="mt-2">
-                <div class="row p-4" id="celulaAnimal">
-                    <div
-                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center card">
-                        <h3 class="card-title my-3 text-center border-bottom w-100 p-2">¿Qué es una célula animal?</h3>
-                        
-                        <img src="./assets/img/celulaAnimal.jpg" class="img-fluid w-100 m-auto quitarFondo" alt="">
-                        <div class="parrafos mt-3 color1 p-3 rounded lead text-dark">
+                <div class="row" id="celulaAnimal">
+                    <div class="col-sm-12 col-md-12 col-lg-12 ca m-0 p-0 row celulaAnimal p-3 shadow">
+                        <div class="imagen col-md-5 d-flex justify-content-center align-items-center p-3"> 
+                            <button type="button" class="btn btn-primary btn-ca" data-bs-toggle="modal" data-bs-target="#caracteristicaAnimal">
+                                📚
+                            </button>
+                            <img src="./assets/img/celulaAnimal.jpg" class="m-auto rounded" alt="">
+                        </div>
+
+                        <div class="parrafos mt-3 lead text-dark col-md-7 rounded">
                             <p>
                                 La célula animal es una célula eucariota caracterizada por la presencia de núcleo, membrana
                                 plasmática y citoplasma. Se diferencia de la célula vegetal por la ausencia de pared celular
@@ -146,110 +149,17 @@
                                 reproductor.
                             </p>
                         </div>
-
-                        <h3 class="card-title my-3 text-center">Características de la célula animal</h3>
-                        <div class="accordion accordion-flush w-100" id="accordionFlushExample">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingOne">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseOne" aria-expanded="false"
-                                        aria-controls="flush-collapseOne">
-                                        Nutrición
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseOne" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        La nutrición de las células animales es heterótrofa, lo que quiere decir que
-                                        necesitan obtener nutrientes y energía del material orgánico de otros seres
-                                        vivos.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingTwo">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseTwo" aria-expanded="false"
-                                        aria-controls="flush-collapseTwo">
-                                        Energía
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseTwo" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        <p>La mitocondria es la encargada de generar energía en la célula animal, a
-                                            través del proceso de respiración celular. En este proceso se produce el ATP
-                                            a partir de la glucosa.</p>
-
-                                        <p>Las mitocondrias son equivalentes a los cloroplastos presentes en las células
-                                            vegetales, pues ambos se encargan de producir energía.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingThree">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseThree" aria-expanded="false"
-                                        aria-controls="flush-collapseThree">
-                                        Vacuolas
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseThree" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        Las vacuolas se asemejan a unos sacos de agua. En las células animales suelen
-                                        ser muy numerosas y pequeñas. Su función es almacenar agua, iones y desechos
-                                        intracelulares.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingFour">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseFour" aria-expanded="false"
-                                        aria-controls="flush-collapseFour">
-                                        Citocinesis
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseFour" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        La citocinesis es la división del citoplasma durante la división celular
-                                        (mitosis o meiosis). En las células animales se produce a través de un anillo de
-                                        filamentos de actina, que aprieta la membrana plasmática a la mitad, separando
-                                        dos nuevas células.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingFive">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseFive" aria-expanded="false"
-                                        aria-controls="flush-collapseFive">
-                                        Lisosomas y centrosomas
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseFive" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
-                                    <div class="accordion-body">
-                                        Las células animales poseen lisosomas, organelos membranosos que se encargan de
-                                        la digestión intracelular. También poseen los centrosomas, que son estructuras
-                                        cilíndricas involucradas en la división celular animal, que no se encuentran en
-                                        las células vegetales.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
                     </div>
 
-                    <div
-                        id="celulaVegetal"
-                        class="col-sm-12 col-md-6 col-lg-6 d-flex flex-column justifi-content-center align-items-center card">
-                        <h3 class="card-title my-3 text-center border-bottom w-100 p-2">¿Qué es una célula vegetal?</h3>
-                        <img src="./assets/img/celulaVegetal.jpg" class="img-fluid w-100 m-auto quitarFondo" alt="">
-                        <div class="parrafos mt-3 color2 p-3 rounded lead text-dark">
+                    <div id="celulaVegetal" class="col-sm-12 col-md-12 col-lg-12 ca m-0 p-0 row celulaVegetal p-3 shadow">
+                        <div class="imagen col-md-5 d-flex justify-content-center align-items-center p-3">
+                             <button type="button" class="btn btn-primary btn-ca" data-bs-toggle="modal" data-bs-target="#caracteristicaVegetal">
+                                📚
+                            </button>
+                            <img src="./assets/img/celulaVegetal.jpg" class="m-auto rounded" alt="">
+                        </div>
+
+                        <div class="parrafos mt-3 lead text-dark col-md-7 rounded">
                             <p>
                                 La célula vegetal es una célula eucariota que se caracteriza por la presencia de una pared
                                 celular que le da soporte y protección, a la vez que permite la comunicación celular. Esta
@@ -263,134 +173,6 @@
                                 fotosíntesis. Algo fundamental, pues permite a las plantas liberar el oxígeno que los seres
                                 vivos necesitan para existir.
                             </p>
-                        </div>
-
-                        <h3 class="card-title my-3 text-center">Características de la célula vegetal</h3>
-                        <div class="accordion accordion-flush w-100" id="accordionFlushExample2">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingOne">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseUno" aria-expanded="false"
-                                        aria-controls="flush-collapseOne">
-                                        Nutrición
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseUno" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        La nutrición de las células vegetales es autótrofa, por lo que son capaces de
-                                        sintetizar todos los nutrientes que necesitan a partir de material inorgánico.
-                                        Es decir, son independientes de otros seres vivos para obtener sus nutrientes.
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingTwo">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseDos" aria-expanded="false"
-                                        aria-controls="flush-collapseTwo">
-                                        Energía
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseDos" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        <p>Los cloroplastos presentes en las células vegetales se encargan de llevar a
-                                            cabo el proceso de fotosíntesis, donde se utiliza la luz solar como fuente
-                                            de energía. Esto es posible con la ayuda de la clorofila, una sustancia
-                                            presente en el interior de los cloroplastos que absorbe la luz solar.</p>
-                                        <p>Estos cloroplastos se encuentran junto a la membrana y miden aproximadamente
-                                            cinco micrómetros.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingThree">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseTres" aria-expanded="false"
-                                        aria-controls="flush-collapseThree">
-                                        Pared celular
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseTres" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingTres" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        <p>
-                                            La característica más resaltante de las células vegetales es una pared
-                                            celular que rodea a la membrana plasmática. Esta pared está compuesta
-                                            principalmente por celulosa y puede medir entre 0,1 a 10 micras.
-                                        </p>
-
-                                        <p>
-                                            La pared celular le otorga protección, estabilidad y rigidez a la célula
-                                            vegetal.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingFour">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseCuatro" aria-expanded="false"
-                                        aria-controls="flush-collapseFour">
-                                        Vacuolas
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseCuatro" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        <p>
-                                            Las células vegetales presentan una sola vacuola de gran tamaño que puede
-                                            llegar a abarcar hasta 90% de la célula.
-                                        </p>
-
-                                        <p>
-                                            Su función es almacenar agua y mantener la turgencia de la célula. Cuando la
-                                            vacuola está vacía la planta se marchita y pierde rigidez.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingFive">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseCinco" aria-expanded="false"
-                                        aria-controls="flush-collapseFive">
-                                        Citocinesis
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseCinco" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        En las células vegetales, luego de producirse la división del núcleo, se produce
-                                        una acumulación de vesículas del Aparato de Golgi. Estas vesículas se fusionan y
-                                        dan origen a una nueva pared celular entre las dos células.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="flush-headingFive">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                        data-bs-target="#flush-collapseSeis" aria-expanded="false"
-                                        aria-controls="flush-collapseFive">
-                                        Plasmodesmata y glioxisomas
-                                    </button>
-                                </h2>
-                                <div id="flush-collapseSeis" class="accordion-collapse collapse"
-                                    aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample2">
-                                    <div class="accordion-body">
-                                        <p>
-                                            En las células vegetales se encuentran los plasmodesmatas, que son poros de la pared celular que permiten el paso de moléculas entre las células vegetales.
-                                        </p>
-
-                                        <p>
-                                            Los glioxisomas son organelos que se consiguen únicamente en las células vegetales. En estas estructuras se almacenan y degradan los lípidos, principalmente en las semillas en proceso de germinación.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
                         </div>
                     </div>
                 </div>
@@ -859,6 +641,260 @@
           </div>
         </div>
       </div>
+
+      <!--Modal para las caracteristicas Animal-->        
+        <!-- Modal -->
+        <div class="modal fade" id="caracteristicaAnimal" tabindex="-1" aria-labelledby="caracteristicaAnimalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title my-3 text-center" id="caracteristicaAnimalLabel">Características de la célula animal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="accordion accordion-flush w-100" id="accordionFlushExample">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseOne" aria-expanded="false"
+                                    aria-controls="flush-collapseOne">
+                                    Nutrición
+                                </button>
+                            </h2>
+                            <div id="flush-collapseOne" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    La nutrición de las células animales es heterótrofa, lo que quiere decir que
+                                    necesitan obtener nutrientes y energía del material orgánico de otros seres
+                                    vivos.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                                    aria-controls="flush-collapseTwo">
+                                    Energía
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    <p>La mitocondria es la encargada de generar energía en la célula animal, a
+                                        través del proceso de respiración celular. En este proceso se produce el ATP
+                                        a partir de la glucosa.</p>
+
+                                    <p>Las mitocondrias son equivalentes a los cloroplastos presentes en las células
+                                        vegetales, pues ambos se encargan de producir energía.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseThree" aria-expanded="false"
+                                    aria-controls="flush-collapseThree">
+                                    Vacuolas
+                                </button>
+                            </h2>
+                            <div id="flush-collapseThree" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingThree" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    Las vacuolas se asemejan a unos sacos de agua. En las células animales suelen
+                                    ser muy numerosas y pequeñas. Su función es almacenar agua, iones y desechos
+                                    intracelulares.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseFour" aria-expanded="false"
+                                    aria-controls="flush-collapseFour">
+                                    Citocinesis
+                                </button>
+                            </h2>
+                            <div id="flush-collapseFour" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    La citocinesis es la división del citoplasma durante la división celular
+                                    (mitosis o meiosis). En las células animales se produce a través de un anillo de
+                                    filamentos de actina, que aprieta la membrana plasmática a la mitad, separando
+                                    dos nuevas células.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseFive" aria-expanded="false"
+                                    aria-controls="flush-collapseFive">
+                                    Lisosomas y centrosomas
+                                </button>
+                            </h2>
+                            <div id="flush-collapseFive" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample">
+                                <div class="accordion-body">
+                                    Las células animales poseen lisosomas, organelos membranosos que se encargan de
+                                    la digestión intracelular. También poseen los centrosomas, que son estructuras
+                                    cilíndricas involucradas en la división celular animal, que no se encuentran en
+                                    las células vegetales.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!--Modal para las caracteristicas-->        
+        <!-- Modal -->
+        <div class="modal fade" id="caracteristicaVegetal" tabindex="-1" aria-labelledby="caracteristicaVegetalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title my-3 text-center" id="caracteristicaVegetalLabel">Características de la célula Vegetal</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="accordion accordion-flush w-100" id="accordionFlushExample2">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseUno" aria-expanded="false"
+                                    aria-controls="flush-collapseOne">
+                                    Nutrición
+                                </button>
+                            </h2>
+                            <div id="flush-collapseUno" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingOne" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    La nutrición de las células vegetales es autótrofa, por lo que son capaces de
+                                    sintetizar todos los nutrientes que necesitan a partir de material inorgánico.
+                                    Es decir, son independientes de otros seres vivos para obtener sus nutrientes.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseDos" aria-expanded="false"
+                                    aria-controls="flush-collapseTwo">
+                                    Energía
+                                </button>
+                            </h2>
+                            <div id="flush-collapseDos" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingTwo" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    <p>Los cloroplastos presentes en las células vegetales se encargan de llevar a
+                                        cabo el proceso de fotosíntesis, donde se utiliza la luz solar como fuente
+                                        de energía. Esto es posible con la ayuda de la clorofila, una sustancia
+                                        presente en el interior de los cloroplastos que absorbe la luz solar.</p>
+                                    <p>Estos cloroplastos se encuentran junto a la membrana y miden aproximadamente
+                                        cinco micrómetros.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseTres" aria-expanded="false"
+                                    aria-controls="flush-collapseThree">
+                                    Pared celular
+                                </button>
+                            </h2>
+                            <div id="flush-collapseTres" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingTres" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    <p>
+                                        La característica más resaltante de las células vegetales es una pared
+                                        celular que rodea a la membrana plasmática. Esta pared está compuesta
+                                        principalmente por celulosa y puede medir entre 0,1 a 10 micras.
+                                    </p>
+
+                                    <p>
+                                        La pared celular le otorga protección, estabilidad y rigidez a la célula
+                                        vegetal.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseCuatro" aria-expanded="false"
+                                    aria-controls="flush-collapseFour">
+                                    Vacuolas
+                                </button>
+                            </h2>
+                            <div id="flush-collapseCuatro" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingFour" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    <p>
+                                        Las células vegetales presentan una sola vacuola de gran tamaño que puede
+                                        llegar a abarcar hasta 90% de la célula.
+                                    </p>
+
+                                    <p>
+                                        Su función es almacenar agua y mantener la turgencia de la célula. Cuando la
+                                        vacuola está vacía la planta se marchita y pierde rigidez.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseCinco" aria-expanded="false"
+                                    aria-controls="flush-collapseFive">
+                                    Citocinesis
+                                </button>
+                            </h2>
+                            <div id="flush-collapseCinco" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    En las células vegetales, luego de producirse la división del núcleo, se produce
+                                    una acumulación de vesículas del Aparato de Golgi. Estas vesículas se fusionan y
+                                    dan origen a una nueva pared celular entre las dos células.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="flush-headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#flush-collapseSeis" aria-expanded="false"
+                                    aria-controls="flush-collapseFive">
+                                    Plasmodesmata y glioxisomas
+                                </button>
+                            </h2>
+                            <div id="flush-collapseSeis" class="accordion-collapse collapse"
+                                aria-labelledby="flush-headingFive" data-bs-parent="#accordionFlushExample2">
+                                <div class="accordion-body">
+                                    <p>
+                                        En las células vegetales se encuentran los plasmodesmatas, que son poros de la pared celular que permiten el paso de moléculas entre las células vegetales.
+                                    </p>
+
+                                    <p>
+                                        Los glioxisomas son organelos que se consiguen únicamente en las células vegetales. En estas estructuras se almacenan y degradan los lípidos, principalmente en las semillas en proceso de germinación.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                </div>
+            </div>
+            </div>
+        </div>
     <!--Bootstrap js-->
     <script src="./assets/bootstrap/js/bootstrap.bundle.min.js"></script>
     <script src="./assets/sweeatalert/sweetalert2@11.js"></script>

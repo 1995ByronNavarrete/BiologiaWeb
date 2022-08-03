@@ -15,10 +15,11 @@ body{
 #btn-enlace{
     position: fixed;
     bottom: 30px;
-    left: 30px;
+    right: 30px;
     z-index: 10;
     border: none;
     background-color: #EBC320;
+    border: 5px solid #4e400b;
     border-radius: 50%;
     width: 60px;
     height: 60px;
@@ -112,4 +113,103 @@ textarea{
 
 .color2{
     background-color: #E3FFD9;
+}
+
+/*celula animal y vegeta*/
+.ca{
+    position:relative;
+}
+
+.ca::after{
+    content: '';
+    position: absolute;
+}
+
+.celulaAnimal{
+    position: relative;
+}
+
+.celulaAnimal .imagen{
+    z-index: 1;
+    position: relative;
+}
+
+.celulaVegetal{
+    position: relative;
+}
+
+.celulaVegetal .imagen{
+    z-index: 1;
+    position: relative;
+}
+
+.celulaAnimal .imagen img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 5px solid #112830;
+}
+
+.celulaVegetal .imagen img{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 5px solid #112830;
+}
+
+.celulaAnimal .imagen .btn-ca{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: inherit;
+}
+
+.celulaVegetal .imagen .btn-ca{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: inherit;
+}
+
+.celulaAnimal::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    height: 70%;
+    background-color: #198754;
+    z-index: 0;
+    border-top: 15px solid #112830;
+}
+
+
+.celulaVegetal::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    height: 70%;
+    background-color: #EB6B66;
+    z-index: 0;
+    border-top: 15px solid #112830;
+}
+
+.celulaAnimal .parrafos{
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    background-color: #fff;
+    border: 5px solid #112830;
+    padding: 20px;
+}
+
+.celulaVegetal .parrafos{
+    position: relative;
+    z-index: 1;
+    box-sizing: border-box;
+    background-color: #fff;
+    border: 5px solid #112830;
+    padding: 20px;
 }
