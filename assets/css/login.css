@@ -51,3 +51,8 @@
     background-color: rgba(255, 255, 255, 0.798);
     z-index: inherit;
 }
+
+/*Tamaño de letra 12px sin espacios*/
+.lz-1{
+    font-size: 11px;
+}
