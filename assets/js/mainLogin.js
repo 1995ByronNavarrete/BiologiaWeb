@@ -4,6 +4,9 @@ import Local from "./modulos/local.js";
 const d = document;
 const registroAlumno = new bootstrap.Modal(d.querySelector("#registroAlumno"), { focus: true });
 
+if(Local.getLocalStorage("sesionMaestro")) window.location.href = "../../../admin/index.html";
+if(Local.getLocalStorage("sesion")) window.location.href = "index.html";
+
 contactFormValidations(".form-login");
 contactFormValidations(".form-estudiante");
 
@@ -12,8 +15,15 @@ contactFormValidations(".form-estudiante");
         const $form = e.target;
         
         if(e.target.classList.contains('form-login')){
+            let tipo = d.querySelector(`.form-login [name=tipoEstatus]`).value;
+            let estado;
+            
+            if(tipo == "est") estado = 'est-';
+            else if(tipo == "mae") estado = 'mae-';
+            else estado = 'adm-';
+
             const dataEstudianteLogin = {
-                user: 'est-' + d.querySelector(`.form-login [name=nombreUsuario]`).value,
+                user: estado + d.querySelector(`.form-login [name=nombreUsuario]`).value,
                 pass: d.querySelector(`.form-login [name=password]`).value
             };
 
@@ -24,15 +34,20 @@ contactFormValidations(".form-estudiante");
                 },
                 body: JSON.stringify(dataEstudianteLogin)
             });
-
             const dataEstudianteJson = await dataEstudiante.json();
-            console.log(dataEstudianteJson);
             if(dataEstudianteJson.acceso === true){
-                Local.setLocalStorage("sesion", dataEstudianteJson.acceso);
-                Local.setLocalStorage("estudiante", dataEstudianteJson);
-                $form.reset();
-                registroAlumno.hide();
-                window.location.href = "index.html";
+                if(estado == "est-"){
+                    Local.setLocalStorage("sesion", dataEstudianteJson.acceso);
+                    Local.setLocalStorage("estudiante", dataEstudianteJson);
+                    $form.reset();
+                    registroAlumno.hide();
+                    window.location.href = "index.html";
+                }
+                else{
+                    Local.setLocalStorage("sesionMaestro", dataEstudianteJson.acceso);
+                    Local.setLocalStorage("maestro", dataEstudianteJson);
+                    window.location.href = "../../../admin/index.html";
+                }
             }else if(dataEstudianteJson.coinciden == 'no'){
                 Swal.fire({
                     title: "Error",

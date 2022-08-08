@@ -49,10 +49,10 @@ const acceso = {
                     <li class="dropdown-header">${dataAlumno.nombre_alumno + dataAlumno.apellido_alumno}</li>
                     <li><hr class="dropdown-divider"></li>
                     <li><a class="dropdown-item disabled" href="#" tabindex="-1" aria-disabled="true">${dataAlumno.cedula}</a></li>
-                    <li><a class="dropdown-item disabled" href="#" tabindex="-1" aria-disabled="true">${dataAlumno.nombre_usuario_alumno}</a></li>
+                    <li><a class="dropdown-item disabled" href="#" tabindex="-1" aria-disabled="true">${dataAlumno.nombre_usuario}</a></li>
                     <li><a class="dropdown-item disabled" href="#" tabindex="-1" aria-disabled="true">${dataAlumno.genero}</a></li>
                     <li><a class="dropdown-item disabled" href="#" tabindex="-1" aria-disabled="true">${dataAlumno.telefono_alumno}</a></li>
-                    <li><a class="dropdown-item" href="#" id="cerrarSesion">Cerrar sesion</a></li>
+                    <li><a class="dropdown-item cerrarSesion" href="#" id="cerrarSesion">Cerrar sesion</a></li>
                 </ul>
             </li>
             `;  
@@ -67,6 +67,14 @@ const acceso = {
             });
             document.querySelector('.navbar-nav').appendChild($test);
 
+            const $nota = crearElement("a",{
+                id: 'nota',
+                className: 'nav-link fw-bold',
+                href: '#',
+                innerHTML: 'Puntaje'
+            });
+            document.querySelector('.navbar-nav').appendChild($nota);
+
             document.getElementById("login").classList.add("d-none")
             document.getElementById("loginbtn").classList.add("d-none")
 
@@ -74,9 +82,9 @@ const acceso = {
             document.getElementById("test").addEventListener("click", () => myModal.show());
         
             //obtener respuestas del alumno
-            enviarRespuesta.addEventListener('click',() =>{
+            enviarRespuesta.addEventListener('click', e =>{
                 const alumno = test.getJson();
-                alumno.then(data => {
+                alumno.then( async data => {
                     data.preguntas[0].r = document.querySelector(".q1").value;
                     data.preguntas[1].r = document.querySelector(".q2").value;
                     data.preguntas[2].r = document.querySelector(".q3").value;
@@ -88,29 +96,52 @@ const acceso = {
                     data.preguntas[8].r = document.querySelector(".q9").value;
                     data.preguntas[9].r = document.querySelector(".q10").value;
                     
-                    console.log(data)
-                    
-                    //limpiar input
-                    limpiarInput('.q1');
-                    limpiarInput('.q2');
-                    limpiarInput('.q3');
-                    limpiarInput('.q7');
-                    limpiarInput('.q8');
-                    limpiarInput('.q9');
-                    limpiarInput('.q10');
-                    
-                    //deseleccionar los checked
-                    deseleccionarChecked('.q4');
-                    deseleccionarChecked('.q5');
-                    deseleccionarChecked('.q6');
-                    myModal.hide();
+                    const req = {
+                        preguntas: JSON.stringify(data.preguntas),
+                        id_alumno: dataAlumno.idAlumno
+                    };
+
+                    const respuesta = await fetch("http://localhost/Proyectos/API/test/insertTest",
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                            },
+                            body: JSON.stringify(req)
+                    });
+
+                    const respuestaJson = await respuesta.json();
+                    if(respuestaJson.status){
+                        //limpiar input
+                        limpiarInput('.q1');
+                        limpiarInput('.q2');
+                        limpiarInput('.q3');
+                        limpiarInput('.q7');
+                        limpiarInput('.q8');
+                        limpiarInput('.q9');
+                        limpiarInput('.q10');
                         
-                    Swal.fire({
-                        title: '¡Espera tu resultado!',
-                        text: 'Suerte',
-                        icon: 'success',
-                        confirmButtonText: 'Aceptar'
-                    })
+                        //deseleccionar los checked
+                        deseleccionarChecked('.q4');
+                        deseleccionarChecked('.q5');
+                        deseleccionarChecked('.q6');
+                        myModal.hide();
+                            
+                        Swal.fire({
+                            title: '¡Espera tu resultado!',
+                            text: 'Suerte',
+                            icon: 'success',
+                            confirmButtonText: 'Aceptar'
+                        })
+                    }
+                    else{
+                        Swal.fire({
+                            title: '¡Error!',
+                            text: 'No se pudo guardar el test',
+                            icon: 'error',
+                            confirmButtonText: 'Aceptar'
+                        })
+                    }
                 })
             })
         }
@@ -121,10 +152,12 @@ const acceso = {
             
     },
     cerrarSesion: () =>{
-        document.querySelector("#cerrarSesion").addEventListener("click", (e) => {
-            Local.removeLocalStorage("sesion");
-            Local.removeLocalStorage("estudiante");
-            location.reload();
+        document.addEventListener("click", (e) => {
+            if(e.target.classList.contains("cerrarSesion")){
+                Local.removeLocalStorage("sesion");
+                Local.removeLocalStorage("estudiante");
+                location.reload();
+            }
         });
     }
 }
